@@ -56,3 +56,6 @@ The complete project documentation, including implementation details, testing sc
 Disclaimer
 
 This project was developed for educational and cybersecurity training purposes in a controlled environment.
+## Full Project Documentation
+
+[View Complete Project Report (PDF)](./SOC_AI_Automation_Project.pdf)
